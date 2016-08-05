@@ -1,31 +1,6 @@
-rWhat capitalization scheme should we stick to? Capitalization Scheme: “Riffle” in common use, “RIFFLE” is acceptable for emphasis.
-“Sandbox” for testing formatting: https://publiclab.org/wiki/edit/sandbox-riffle 
-Direct link to the google document: https://docs.google.com/document/d/1GTvRDV9Nq2zN6RFu4cQ-sCIWIaHGoIJzElE1nrMCmr4/edit?usp=sharing
-
 #Getting started with the RIFFLE datalogger
 
 The RIFFLE is a datalogger that records water quality data, such as temperature, conductivity, and turbidity, from sensor boards that attach to it. The Riffle runs Arduino code, and is small enough to fit inside the mouth of a standard plastic water bottle for a low-cost, waterproof field deployment. For examples of what the Riffle can do, visit https://publiclab.org/tag/riffle
-
-****
-
-** What?** This document contains step-by-step instructions for Getting Started with the Riffle. 
-
-**For Whom?** This guide was created for people who have no prior experience with microelectronics to begin working with bits of circuitry related to water sensing
-
-**Why?** To provide a clear step-by-step process for setting up a Riffle datalogger
-
-**When?** Following this guide should take about an afternoon, with a Riffle and a computer. 
-
-**So That…** People with concerns about water quality can engage with the development and use of water quality sensors
-
-**What For?** After going through this guide, you / your group will have…
-
-* **Open** up the Riffle package you received
-* **Plug in** a power source to the RIFFLE
-* **Check** that the BLINK program preloaded onto the RIFFLE is working
-* **Set up** your computer to program the Riffle using Arduino software
-* **Connect** your first sensor and record dataT 
-* **Add more steps here…**
 
 ****
 
