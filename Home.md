@@ -14,14 +14,6 @@ The RIFFLE is a datalogger that records water quality data, such as temperature,
   * Install the Arduino IDE and libraries
   * Arduino tutorials
 * Basic Datalogging
-* Connecting Other Sensors
-  * one wire temperature sensors
-  * thermistors
-  * light sensors
-* Charging the Battery
-* Next Steps
-  * Field Deployment
-  * Setting up a Github account
 
 ****
 
@@ -141,7 +133,7 @@ Check that you received all the Riffle pieces in your shipment:
 #Setting up the Arduino IDE
 
 The RIFFLE can be programmed in the Arduino IDE (“integrated development environment”) as an "Arduino UNO" board. To get started working with the RIFFLE,
-* Install the Driver, so the computer and RIFFLE can communicate
+* Install the USB-Serial Driver, so the computer and RIFFLE can communicate
 * Perform the Blink Test, to check that the RIFFLE is working
 * Install the Arduino IDE and work through some Arduino “[Built-In Examples](https://www.arduino.cc/en/Tutorial/BuiltInExamples)” to become familiar with the Arduino “sketches” used to program the RIFFLE
 * Start Basic Datalogging
